@@ -1,0 +1,4 @@
+- [ ] operationId exists
+- [ ] response example exists
+- [ ] no breaking change
+- [ ] validated successfully

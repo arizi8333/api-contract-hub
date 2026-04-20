@@ -1,16 +1,46 @@
+# API Contract Hub
+
+Centralized repository for managing and versioning OpenAPI contracts across services.
+
+## 🎯 Goals
+
+* Single source of truth for API definitions
+* Enable parallel development (FE, BE, QA)
+* Prevent breaking changes
+* Improve API consistency
+
+---
+
+## 📁 Structure
+
+* `apis/` → service-based API definitions
+* `docs/` → guidelines & governance
+* `tools/` → validation scripts
+
+---
+
+## 🚀 Usage
+
+### Validate contracts
+
+make check
+
+### Run Swagger UI
+
+make serve
+
+---
+
+## 🔄 Workflow
+
+1. Define API contract (OpenAPI)
+2. Create PR
+3. Pass validation (CI)
+4. Merge
+5. Backend implements API
+
+---
+
 ## 📄 License
 
-This project is licensed under the MIT License — see the LICENSE file for details.
-
-You are free to use, modify, and distribute this project, including for commercial purposes, with proper attribution.
-
-## ⚠️ Disclaimer
-
-This repository contains API contract definitions intended for development and collaboration purposes.
-It does not include any production data or sensitive information.
-
-## Usage Guidelines
-
-- Do not expose sensitive endpoints publicly
-- Follow versioning rules when modifying contracts
-- Ensure backward compatibility when applicable
+MIT License

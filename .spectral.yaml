@@ -1,0 +1,14 @@
+extends: ["spectral:oas"]
+
+rules:
+  operation-summary:
+    given: "$.paths[*][*]"
+    then:
+      field: summary
+      function: truthy
+
+  operation-operationId:
+    given: "$.paths[*][*]"
+    then:
+      field: operationId
+      function: truthy
