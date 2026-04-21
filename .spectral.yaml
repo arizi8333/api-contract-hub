@@ -12,3 +12,10 @@ rules:
     then:
       field: operationId
       function: truthy
+
+  require-2xx-example:
+    description: "2xx responses must include example"
+    given: "$.paths[*][*].responses[?(@property.match(/^2/))]"
+    then:
+      field: content.application/json.example
+      function: truthy

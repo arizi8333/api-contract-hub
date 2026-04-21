@@ -1,0 +1,9 @@
+# Global fallback
+* @backend-team
+
+# Service ownership
+/apis/user-service/ @backend-team
+/apis/payment-service/ @payments-team
+
+# Docs ownership
+/docs/ @backend-team

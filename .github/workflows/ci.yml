@@ -8,6 +8,18 @@ on:
 jobs:
   validate:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v3
-      - run: make check
+
+      - name: Install tools
+        run: npm install -g @openapitools/openapi-diff
+
+      - name: Lint & Validate
+        run: make check
+
+      - name: Detect Breaking Changes
+        run: |
+          if [ -f previous.yaml ]; then
+            openapi-diff previous.yaml apis/user-service/v1/openapi.yaml --fail-on-breaking
+          fi
